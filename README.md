@@ -1,8 +1,21 @@
 # SHA-256
-Python 3 - SHA-256 cryptographic hashing algorithm
 
+# About
 
+SHA-256 is a Hashing algorithm and is known as a one way process. It is also apart of the SHA-2.
+
+Python 3 was used to create this program.
+
+# Purpose of this project
+
+Getting a better understanding of data integrity and using morden Hashing algorithm.
+
+# Example outcome
+
+# 
 
 # Links
 
 python.org - https://docs.python.org/3/library/hashlib.html
+
+Splunk - https://www.splunk.com/en_us/blog/learn/hashing-cryptography.html
