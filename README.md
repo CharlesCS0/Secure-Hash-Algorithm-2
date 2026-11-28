@@ -12,7 +12,11 @@ Getting a better understanding of data integrity and using morden Hashing algori
 
 # Example outcome
 
-# 
+# Tested playforms
+
+This program has been tested and workd Windows 11 and Linux Mint.
+
+**Note: MacOS has not been tested due to the Author not having access to the operating system.**
 
 # Links
 
