@@ -1,5 +1,9 @@
 # SHA-256
 
+# Disclaimer
+
+Hashing is a one way process, which makes recovering the original data nearly impossible.
+
 # About
 
 SHA-256 is a Hashing algorithm and is known as a one way process. It is also apart of the SHA-2.
@@ -17,6 +21,10 @@ Getting a better understanding of data integrity and using morden Hashing algori
 This program has been tested and workd Windows 11 and Linux Mint.
 
 **Note: MacOS has not been tested due to the Author not having access to the operating system.**
+
+# Requirements 
+
+Python 3
 
 # Links
 
