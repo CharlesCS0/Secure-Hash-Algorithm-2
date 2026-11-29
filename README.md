@@ -28,6 +28,8 @@ Python 3
 
 # Links
 
-python.org - https://docs.python.org/3/library/hashlib.html
+Python.org - https://docs.python.org/3/library/hashlib.html
+
+Python 3 Download - https://www.python.org/downloads/
 
 Splunk - https://www.splunk.com/en_us/blog/learn/hashing-cryptography.html
