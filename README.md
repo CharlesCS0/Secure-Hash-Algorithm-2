@@ -29,7 +29,7 @@ a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e
 
 # Tested playforms
 
-This program has been tested and workd Windows 11 and Linux Mint.
+This program has been tested and worked on Windows 11 Pro and Linux Mint Cinnamon Edition 22.3.
 
 **Note: MacOS has not been tested due to the Author not having access to the operating system.**
 
