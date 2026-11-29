@@ -27,8 +27,6 @@ The Python 3 program with the SHA-256 Hash turned it into:
 a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e
 ```
 
-
-
 # Tested playforms
 
 This program has been tested and workd Windows 11 and Linux Mint.
