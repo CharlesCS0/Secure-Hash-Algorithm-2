@@ -24,7 +24,7 @@ This program has been tested and workd Windows 11 and Linux Mint.
 
 # Requirements 
 
-Python 3
+[Python 3](https://www.python.org/downloads/)
 
 # Links
 
