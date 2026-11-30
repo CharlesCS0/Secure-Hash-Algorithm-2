@@ -46,3 +46,5 @@ Python.org - https://docs.python.org/3/library/hashlib.html
 Python 3 Download - https://www.python.org/downloads/
 
 Splunk - https://www.splunk.com/en_us/blog/learn/hashing-cryptography.html
+
+Video - https://www.youtube.com/watch?v=i-h0CtKde6w
