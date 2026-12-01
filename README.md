@@ -34,8 +34,8 @@ Getting a better understanding of data integrity and using modern Hashing algori
 # Tested platforms
 
 This program has been tested on:
-- Windows 11 Pro 26H2
-- Linux Mint Cinnamon Edition 22.3
+- Windows 11 Pro
+- Linux Mint Cinnamon Edition
 
 **Note: macOS has not been tested due to the Author not having access to the operating system.**
 
