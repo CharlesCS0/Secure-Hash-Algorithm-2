@@ -1,4 +1,4 @@
-# SHA-2-Group
+# SHA-2
 
 # Disclaimer
 
@@ -19,17 +19,6 @@ Python 3 was used to create this program.
 Getting a better understanding of data integrity and using morden Hashing algorithm.
 
 # Example outcome
-
-The data below is test data:
-
-```
-Hello World
-```
-The Python 3 program with the SHA-256 Hash turned it into:
-
-```
-a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e
-```
 
 | **SHA-2**   | **Hello Wolrd**     |
 | -------- | -------- |
