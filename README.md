@@ -2,7 +2,7 @@
 
 # Disclaimer
 
-Hashing is a one way process, which makes recovering the original data nearly impossible.
+Hashing is a one-way process, which makes recovering the original data nearly impossible.
 
 # About
 
@@ -27,13 +27,13 @@ Getting a better understanding of data integrity and using morden Hashing algori
 | SHA-384       | 99514329186b2f6ae4a1329e7ee6c610a729636335174ac6b740f9028396fcc803d0e93863a7c3d90f86beee782f4f3f   |
 | SHA-512       | 2c74fd17edafd80e8447b0d46741ee243b7eb74dd2149a0ab1b9246fb30382f27e853d8585719e0e67cbda0daa8f51671064615d645ae27acb15bfb1447f459b   |
 
-# Tested playforms
+# Tested platforms
 
 This program has been tested on:
 - Windows 11 Pro 26H2
 - Linux Mint Cinnamon Edition 22.3
 
-**Note: MacOS has not been tested due to the Author not having access to the operating system.**
+**Note: macOS has not been tested due to the Author not having access to the operating system.**
 
 # Requirements 
 
