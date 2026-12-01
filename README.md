@@ -6,7 +6,11 @@ Hashing is a one way process, which makes recovering the original data nearly im
 
 # About
 
-SHA-256 is a Hashing algorithm and is known as a one-way process. It is also apart of the SHA-2 group.
+SHA-2 is a group of hashing algorithms using the test "Hello World!. These inlcude:
+- SHA-224
+- SHA-256
+- SHA-383
+- SHA-512
 
 Python 3 was used to create this program.
 
