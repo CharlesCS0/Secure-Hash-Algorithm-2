@@ -2,7 +2,7 @@
 
 # Disclaimer
 
-Hashing is a one-way process, which makes recovering the original data is nearly impossible.
+Hashing is a one-way process, which makes recovering the original data nearly impossible.
 
 # About
 
