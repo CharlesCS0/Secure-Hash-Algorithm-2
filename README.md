@@ -6,13 +6,17 @@ Hashing is a one-way process, which makes recovering the original data nearly im
 
 # About
 
+Python 3 was used to create this program.
+
 SHA-2 is a group of hashing algorithms using the text "Hello World!. These inlcude:
 - SHA-224
 - SHA-256
 - SHA-384
 - SHA-512
 
-Python 3 was used to create this program.
+The SHA-2 algorithms not included in the repository include:
+- SHA-512/224
+- SHA-512/256
 
 # Purpose of this project
 
