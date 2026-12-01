@@ -1,4 +1,4 @@
-# SHA-256
+# SHA-2-Group
 
 # Disclaimer
 
