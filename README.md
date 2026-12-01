@@ -31,6 +31,13 @@ The Python 3 program with the SHA-256 Hash turned it into:
 a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e
 ```
 
+| **SHA-2**   | **Hello Wolrd**     |
+| -------- | -------- |
+| SHA-224       | txt   |
+| SHA-256       | txt   |
+| SHA-384       | txt   |
+| SHA-512       | txt   |
+
 # Tested playforms
 
 This program has been tested on:
