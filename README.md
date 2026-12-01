@@ -24,7 +24,7 @@ Getting a better understanding of data integrity and using morden Hashing algori
 
 # Example outcome
 
-| **SHA-2**   | **Hello Wolrd**     |
+| **SHA-2**   | **Hello World**     |
 | -------- | -------- |
 | SHA-224       | c4890faffdb0105d991a461e668e276685401b02eab1ef4372795047   |
 | SHA-256       | a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e   |
