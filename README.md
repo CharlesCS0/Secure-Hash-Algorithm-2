@@ -20,7 +20,7 @@ The SHA-2 algorithms not included in the repository include:
 
 # Purpose of this project
 
-Getting a better understanding of data integrity and using morden Hashing algorithm.
+Getting a better understanding of data integrity and using modern Hashing algorithm. Additionally applying this on data.
 
 # Example outcome
 
