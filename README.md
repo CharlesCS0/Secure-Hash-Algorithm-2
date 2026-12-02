@@ -8,7 +8,7 @@ Hashing is a one-way process, which makes recovering the original data nearly im
 
 Python 3 was used to create this program.
 
-SHA-2 is a group of hashing algorithms using the text "Hello World!. These inlcude:
+SHA-2 is a group of hashing algorithms using the text "Hello World" and includes the following algorithms:
 - SHA-224
 - SHA-256
 - SHA-384
